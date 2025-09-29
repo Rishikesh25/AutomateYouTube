@@ -76,8 +76,11 @@ about = wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//div//a[@h
 
 about.click();
 
-       WebElement  message = wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath("(//p[@class=\"lb-font-display-3 lb-font-color-text-primary\"])[1]")));
-      System.out.println(message.getText());
+     //  WebElement  message = wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath("(//p[@class=\"lb-font-display-3 lb-font-color-text-primary\"])[1]")));
+      //section[@class="ytabout__content"]
+  WebElement  message = wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath("//section[@class=\"ytabout__content\"]")));
+
+       System.out.println(message.getText());
 
 
                 }
